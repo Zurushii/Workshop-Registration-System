@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.workshop.controller.AdminViewStudentsController"
+            stylesheets="/css/admin-view-students.css">
+
+    <top>
+	    <BorderPane styleClass="top-bar">
+	        <!-- Back button on the left -->
+	        <right>
+	            <Button text="← Back" onAction="#handleBackButton" styleClass="danger-button"/>
+	        </right>
+	
+	        <!-- Centered label -->
+	        <center>
+	            <Label text="🎓 Manage Students Account" styleClass="top-bar-label"/>
+	        </center>
+	    </BorderPane>
+	</top>
+
+
+
+
+
+    <center>
+    	<VBox styleClass="content-area" spacing="10">
+        	<TableView fx:id="studentsTable">
+                <columns>
+                    <TableColumn fx:id="colNumber" text="ID" prefWidth="50"/>
+                    <TableColumn fx:id="colUsername" text="FullName" prefWidth="150"/>
+                    <TableColumn fx:id="colEmail" text="Email" prefWidth="200"/>
+                    <TableColumn fx:id="colRole" text="Role" prefWidth="100"/>
+                    <TableColumn fx:id="colAction" text="Actions" prefWidth="100"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

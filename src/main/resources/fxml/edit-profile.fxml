@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.workshop.controller.EditProfileController"
+            prefWidth="800" prefHeight="600"
+            style="-fx-background-color: #2c3e50;">
+
+    <!-- Title -->
+    <top>
+        <HBox alignment="CENTER" style="-fx-background-color: #1a252f;">
+		    <padding>
+		        <Insets top="15" right="15" bottom="15" left="15"/>
+		    </padding>
+		    <Label text="Edit Profile" style="-fx-text-fill: white;">
+		        <font>
+		            <Font name="Arial Bold" size="22"/>
+		        </font>
+		    </Label>
+		</HBox>
+    </top>
+
+    <!-- Form -->
+    <center>
+        <GridPane hgap="20" vgap="20" alignment="CENTER">
+            <padding>
+                <Insets top="40" right="60" bottom="40" left="60"/>
+            </padding>
+
+            <Label text="FullName:" style="-fx-text-fill: white; -fx-font-size: 14;" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="usernameField" promptText="Enter Your FullName"
+                       style="-fx-background-radius: 6; -fx-padding: 6;" 
+                       GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Email:" style="-fx-text-fill: white; -fx-font-size: 14;" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="emailField" promptText="Enter email"
+                       style="-fx-background-radius: 6; -fx-padding: 6;"
+                       GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Phone:" style="-fx-text-fill: white; -fx-font-size: 14;" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="phoneField" promptText="Enter phone number"
+                       style="-fx-background-radius: 6; -fx-padding: 6;"
+                       GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Program:" style="-fx-text-fill: white; -fx-font-size: 14;" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="programField" promptText="Enter program"
+                       style="-fx-background-radius: 6; -fx-padding: 6;"
+                       GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                       
+             <Label fx:id="messageLabel" text=""
+				       style="-fx-text-fill: red; -fx-font-size: 14;"
+				       GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+        </GridPane>
+    </center>
+
+    <!-- Buttons -->
+    <bottom>
+       <HBox alignment="CENTER" spacing="25" style="-fx-background-color: #1a252f;">
+		    <padding>
+		        <Insets top="20" right="20" bottom="20" left="20"/>
+		    </padding>
+		    <Button fx:id="cancelButton" text="⬅ Cancel"
+		            style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8; -fx-padding: 8 20;"/>
+		    <Button fx:id="saveButton" text="💾 Save"
+		            style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8; -fx-padding: 8 20;"/>
+		</HBox>
+    </bottom>
+</BorderPane>

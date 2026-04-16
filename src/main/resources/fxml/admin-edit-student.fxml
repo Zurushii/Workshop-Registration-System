@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.workshop.controller.AdminEditStudentController"
+            fx:id="borderPane"
+            stylesheets="/css/admin-edit-student.css"
+            prefWidth="800" prefHeight="600">
+
+    <!-- Top Bar -->
+    <top>
+        <HBox fx:id="topBar" alignment="CENTER" spacing="10">
+            <Label fx:id="titleLabel" text="Edit Student"/>
+        </HBox>
+    </top>
+
+    <!-- Center Content -->
+    <center>
+        <GridPane fx:id="formGrid" hgap="20" vgap="20" alignment="CENTER">
+            <Label text="FullName:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtUsername" GridPane.rowIndex="0" GridPane.columnIndex="1" promptText="Enter Username"/>
+
+            <Label text="Email:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtEmail" GridPane.rowIndex="1" GridPane.columnIndex="1" promptText="Enter Email"/>
+
+            <Label text="Phone:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtPhone" GridPane.rowIndex="2" GridPane.columnIndex="1" promptText="Enter Phone Number"/>
+
+            <Label text="Program:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtProgram" GridPane.rowIndex="3" GridPane.columnIndex="1" promptText="Enter Program"/>
+        </GridPane>
+    </center>
+
+    <!-- Bottom Bar -->
+    <bottom>
+        <HBox fx:id="bottomBar" alignment="CENTER" spacing="25">
+            <Button fx:id="cancelButton" text="⬅ Cancel" onAction="#handleBack"/>
+            <Button fx:id="saveButton" text="💾 Save" onAction="#handleSave"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

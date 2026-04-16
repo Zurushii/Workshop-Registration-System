@@ -1,0 +1,73 @@
+/* ===== Root ===== */
+.root {
+    -fx-background-color: #34495e;
+    -fx-font-family: "Arial";
+}
+
+/* ===== Top Bar ===== */
+/* Top bar */
+.top-bar {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 12;
+}
+.top-bar-label {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold; /* Keep top bar title bold */
+}
+
+/* Content area */
+.content-area {
+    -fx-background-color: #3b4c63;
+    -fx-background-radius: 10;
+    -fx-padding: 30 40 30 40;
+}
+
+/* Profile title inside card */
+.profile-title {
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* Field labels (headers) */
+.profile-header {
+    -fx-font-weight: normal; /* Not bold */
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 14px; /* Same as profile values */
+}
+
+.profile-field {
+    -fx-font-weight: normal;
+    -fx-text-fill: white; /* correct property */
+    -fx-font-size: 14px;
+}
+
+/* Field values */
+.profile-value {
+    -fx-font-weight: normal;
+	-fx-font-fill: white;
+    -fx-font-size: 16px;
+}
+
+/* Bottom button bar */
+.bottom-bar {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 12;
+}
+
+/* Buttons */
+.primary-button {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 6 18;
+    -fx-background-radius: 8;
+}
+.danger-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 6 18;
+    -fx-background-radius: 8;
+}

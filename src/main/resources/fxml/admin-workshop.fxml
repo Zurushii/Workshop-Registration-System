@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.workshop.controller.AdminWorkshopsController"
+            stylesheets="/css/admin-workshops.css">
+
+    <!-- ===== TOP BAR ===== -->
+	<top>
+	    <HBox styleClass="top-bar" spacing="10" alignment="CENTER_LEFT">
+	        <Label text="⚙ Manage Workshops" styleClass="top-bar-label"/>
+	        <Pane HBox.hgrow="ALWAYS"/> <!-- pushes the button to the right -->
+	        <Button text="⬅ Back"
+	                onAction="#handleBack"
+	                styleClass="back-button"/>
+	    </HBox>
+	</top>
+    <!-- ===== MAIN CONTENT ===== -->
+    <center>
+        <VBox spacing="15" styleClass="content-area">
+            <TableView fx:id="workshopTable" prefHeight="300" prefWidth="945">
+                <columns>
+                    <TableColumn fx:id="colNumber" text="ID" prefWidth="50"/>
+                    <TableColumn fx:id="colTitle" text="Title" prefWidth="150"/>
+                    <TableColumn fx:id="colDate" text="Date" prefWidth="120"/>
+                    <TableColumn fx:id="colTime" text="Time" prefWidth="100"/>
+                    <TableColumn fx:id="colLocation" text="Location" prefWidth="150"/>
+                    <TableColumn fx:id="colCapacity" text="Capacity" prefWidth="100"/>
+                    <TableColumn fx:id="statusColumn" text="Status" prefWidth="120" />
+                    <TableColumn fx:id="colAction" text="Action" prefWidth="150" />
+                </columns>
+            </TableView>
+
+            <HBox spacing="10">
+                <Button text="➕ Add Workshop" onAction="#handleAddWorkshop" styleClass="primary-button"/>
+                <Button text="✏ Edit Workshop" onAction="#handleEditWorkshop" styleClass="secondary-button"/>
+                <Button text="📄 Export Participants" onAction="#handleExportToPDF" styleClass="secondary-button"/>
+                <Button fx:id="btnCancelWorkshop" text="Cancel Workshop" onAction="#handleCancelWorkshop" styleClass="danger-button"/>
+                <Button text="🗑 Delete Workshop" onAction="#handleDeleteWorkshop" styleClass="danger-button"/>             
+            </HBox>
+
+            <Label fx:id="messageLabel" styleClass="message-label"/>
+        </VBox>
+    </center>
+</BorderPane>

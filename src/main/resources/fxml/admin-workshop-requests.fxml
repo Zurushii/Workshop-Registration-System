@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.workshop.controller.AdminWorkshopRequestsController"
+            stylesheets="/css/admin-workshops-request.css">
+
+    <!-- ===== TOP BAR ===== -->
+    <top>
+        <HBox spacing="10" styleClass="top-bar">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label text="📋 Workshop Join Requests" styleClass="top-bar-label"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="← Back" styleClass="back-button"
+                    onAction="#handleBack"/>
+        </HBox>
+    </top>
+
+    <!-- ===== MAIN TABLE CONTENT ===== -->
+    <center>
+        <VBox spacing="15" alignment="TOP_CENTER">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="All Workshop Join Requests" styleClass="section-title"/>
+
+            <!-- 🔍 Filter Bar -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Filter by:"/>
+                <TextField fx:id="searchField" promptText="Search Student Name" prefWidth="200"/>
+                <ComboBox fx:id="statusFilter" promptText="Status (All)" prefWidth="150"/>
+                <ComboBox fx:id="workshopFilter" promptText="Workshop (All)" prefWidth="200"/>
+                <Button text="Clear Filters" onAction="#handleClearFilters" styleClass="secondary-button"/>
+            </HBox>
+
+            <TableView fx:id="requestTable" prefWidth="754" prefHeight="400" styleClass="table-view">
+                <columns>
+                    <TableColumn fx:id="colNumber" text="ID" prefWidth="60"/>
+                    <TableColumn fx:id="colStudent" text="Student Name" prefWidth="180"/>
+                    <TableColumn fx:id="colWorkshop" text="Workshop Title" prefWidth="220"/>
+                    <TableColumn fx:id="colStatus" text="Status" prefWidth="120"/>
+                    <TableColumn fx:id="colDate" text="Request Date" prefWidth="160"/>
+                </columns>
+            </TableView>
+
+            <!-- ===== ACTION BUTTONS ===== -->
+            <HBox spacing="15" alignment="CENTER">
+                <Button text="Approve Request" styleClass="primary-button"
+                        onAction="#handleApproveRequest"/>
+                <Button text="Reject Request" styleClass="danger-button"
+                        onAction="#handleRejectRequest"/>
+                <Button text="Refresh" styleClass="secondary-button"
+                        onAction="#handleRefresh"/>
+                <Button text="Delete Request"
+                        onAction="#handleDeleteRequest"
+                        fx:id="deleteRequestButton"/>         
+            </HBox>
+
+            <Label fx:id="messageLabel" textFill="#2ecc71" style="-fx-font-size: 14px;"/>
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,92 @@
+/* ===============================
+   Admin Edit Student CSS
+   Copied from edit-profile.fxml
+   =============================== */
+
+/* Root BorderPane */
+.border-pane {
+    -fx-background-color: #2c3e50;
+    -fx-font-family: "Arial", sans-serif;
+}
+
+#borderPane {
+    -fx-background-color: #2c3e50; /* dark bluish background */
+}
+
+/* Top Bar */
+#topBar {
+    -fx-background-color: #1a252f;
+    -fx-padding: 15;
+    -fx-alignment: CENTER;
+}
+
+#topBar Label {
+    -fx-text-fill: white;
+    -fx-font-size: 22;
+    -fx-font-weight: bold;
+}
+
+#topBar Button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+
+/* Form Grid */
+#formGrid {
+    -fx-hgap: 20;
+    -fx-vgap: 20;
+    -fx-alignment: CENTER;
+    -fx-padding: 40 60 40 60;
+}
+
+#formGrid Label {
+    -fx-text-fill: white;
+    -fx-font-size: 14;
+}
+
+#formGrid TextField {
+    -fx-background-radius: 6;
+    -fx-padding: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #bdc3c7;
+    -fx-background-color: white;
+}
+
+/* Bottom Bar */
+#bottomBar {
+    -fx-background-color: #1a252f;
+    -fx-alignment: CENTER;
+    -fx-spacing: 25;
+    -fx-padding: 20;
+}
+
+#bottomBar Button {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+
+#bottomBar Button#saveButton {
+    -fx-background-color: #2ecc71;
+}
+
+#bottomBar Button#cancelButton {
+    -fx-background-color: #e74c3c;
+}
+
+/* Hover effects */
+#topBar Button:hover,
+#bottomBar Button:hover {
+    -fx-opacity: 0.85;
+}
+
+#formGrid TextField:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+}

@@ -1,0 +1,60 @@
+/* Root background white */
+.dashboard-root {
+    -fx-background-color: #ffffff; /* clean white */
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #f5f5f5;
+}
+
+.sidebar .button {
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #000000;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.sidebar .button:hover {
+    -fx-background-color: #d6d6d6;
+}
+
+/* Logout button */
+.logout-button {
+    -fx-background-color: #ff4d4d;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+}
+
+.logout-button:hover {
+    -fx-background-color: #e60000;
+}
+
+/* Table styling */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-control-inner-background: #ffffff;
+    -fx-table-cell-border-color: #e0e0e0;
+    -fx-text-fill: #000000;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f5f5f5;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: #e0e0e0;
+    -fx-text-fill: #000000;
+}
+
+/* Buttons (e.g. Register) */
+.button {
+    -fx-background-color: #0078d7;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+}
+
+.button:hover {
+    -fx-background-color: #3399ff;
+}

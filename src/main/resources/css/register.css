@@ -1,0 +1,90 @@
+/* ====== Root Background ====== */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom right, #2c3e50, #3a506b);
+}
+
+/* ====== Register Card Container ====== */
+.register-container {
+    -fx-background-color: #2d3748;
+    -fx-border-color: #4a5568;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 15, 0, 0, 5);
+    -fx-padding: 25;
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+.register-container:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 20, 0, 0, 8);
+}
+
+/* ====== Typography ====== */
+.title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f7fafc;
+    -fx-alignment: center;
+    -fx-padding: 20 0 10 0;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #e2e8f0;
+}
+
+/* ====== Input Fields ====== */
+.input-field {
+    -fx-pref-width: 240;
+    -fx-background-color: #1a202c;
+    -fx-text-fill: #edf2f7;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #4a5568;
+    -fx-padding: 8;
+    -fx-prompt-text-fill: #a0aec0;
+}
+
+.input-field:focused {
+    -fx-border-color: #63b3ed;
+    -fx-border-width: 2;
+}
+
+/* ====== Buttons ====== */
+.primary-button {
+    -fx-background-color: linear-gradient(to bottom, #3182ce, #4299e1);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #3182ce;
+}
+
+.link-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #63b3ed;
+    -fx-underline: true;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
+
+.link-button:hover,
+.link-button:armed,
+.link-button:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-effect: none;
+}
+
+/* ====== Message Label ====== */
+.message-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: tomato;
+    -fx-alignment: center;
+    -fx-wrap-text: true;
+}

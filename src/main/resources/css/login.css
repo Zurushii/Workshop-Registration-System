@@ -1,0 +1,78 @@
+/* ====== Root Background ====== */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom right, #2c3e50, #3a506b);
+}
+
+/* ====== Login Card Container ====== */
+.login-container {
+    -fx-background-color: #2d3748;
+    -fx-border-color: #4a5568;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 4);
+}
+
+/* ====== Typography ====== */
+.title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f7fafc;
+    -fx-alignment: center;
+}
+
+.subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #a0aec0;
+    -fx-alignment: center;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #e2e8f0;
+}
+
+.message-label {
+    -fx-font-size: 13px;
+    -fx-font-style: italic;
+    -fx-text-fill: tomato;
+    -fx-alignment: center;
+}
+
+/* ====== Input Fields ====== */
+.input-field {
+    -fx-pref-width: 240;
+    -fx-background-color: #1a202c;
+    -fx-text-fill: #edf2f7;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #4a5568;
+    -fx-padding: 6 10;
+}
+
+/* ====== Buttons ====== */
+.primary-button {
+    -fx-background-color: #3182ce;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 6 20;
+    -fx-cursor: hand;
+}
+
+.link-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #63b3ed;
+    -fx-underline: true;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+}
+
+.link-button:hover,
+.link-button:armed,
+.link-button:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-effect: none;
+}

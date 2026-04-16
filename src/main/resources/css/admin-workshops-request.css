@@ -1,0 +1,151 @@
+/* ===== Global Background ===== */
+.root {
+    -fx-background-color: #1e2a38;
+    -fx-font-family: "Segoe UI";
+}
+
+/* ===== Top Bar ===== */
+.top-bar {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 12;
+}
+
+.top-bar-label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+/* ===== Section Title ===== */
+.section-title {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 0 10 0;
+}
+
+/* ===== Filter Bar ===== */
+.label {
+    -fx-text-fill: white;
+}
+
+.combo-box {
+    -fx-background-color: #2c3e50;
+    -fx-border-color: #34495e;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-text-fill: white;
+}
+
+/* Make text inside ComboBox white */
+.combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: #2c3e50;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: #34495e;
+}
+
+.combo-box .text-field,
+.combo-box .arrow-button .arrow {
+    -fx-text-fill: white;
+}
+
+/* Style ComboBox prompt text */
+.combo-box .text-field:focused,
+.combo-box .text-field:prompt-text,
+.combo-box .text-field:empty {
+    -fx-prompt-text-fill: #d0d0d0;
+}
+
+.combo-box:hover {
+    -fx-background-color: #34495e;
+}
+
+/* ===== Table Styling ===== */
+.table-view {
+    -fx-background-color: #243447;
+    -fx-control-inner-background: #1e2a38;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-border-radius: 6;
+    -fx-padding: 5;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #2c3e50;
+    -fx-border-color: white;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: #1e2a38;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #22303c;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #007acc;
+    -fx-text-fill: white;
+}
+
+/* ===== Buttons ===== */
+.primary-button {
+    -fx-background-color: #007acc;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+.primary-button:hover {
+    -fx-background-color: #005fa3;
+}
+
+.secondary-button {
+    -fx-background-color: #34495e;
+    -fx-text-fill: #ecf0f1;
+    -fx-background-radius: 6;
+}
+.secondary-button:hover {
+    -fx-background-color: #3d566e;
+}
+
+.danger-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+.danger-button:hover {
+    -fx-background-color: #c0392b;
+}
+
+/* ===== Back Button ===== */
+.back-button {
+    -fx-background-color: #e74c3c; /* red color */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 4 10 4 10; /* smaller padding */
+    -fx-font-size: 12px;    /* smaller text */
+    -fx-cursor: hand;
+}
+
+.back-button:hover {
+    -fx-background-color: #c0392b; /* darker red on hover */
+}
+
+/* ===== Messages ===== */
+#messageLabel {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2ecc71; /* success green */
+}

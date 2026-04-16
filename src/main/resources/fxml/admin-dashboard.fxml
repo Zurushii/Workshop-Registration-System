@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.workshop.controller.AdminDashboardController"
+            stylesheets="/css/admin-dashboard.css">
+
+    <!-- ===== TOP BAR ===== -->
+    <top>
+        <HBox styleClass="top-bar">
+            <Label text="📋 Admin Dashboard" styleClass="top-bar-label"/>
+            <Pane HBox.hgrow="ALWAYS"/> <!-- pushes logout to the right -->
+            <Button text="Logout"
+                    onAction="#handleLogout"
+                    styleClass="logout-button"/>
+        </HBox>
+    </top>
+
+    <!-- ===== MAIN CONTENT ===== -->
+	<center>
+	    <VBox spacing="30" alignment="CENTER" styleClass="content-area">
+	
+	        <!-- Top Row: Workshops + Students -->
+	        <HBox spacing="40" alignment="CENTER">
+	            <!-- Workshops Card -->
+	            <VBox spacing="10" alignment="CENTER" styleClass="workshops-card">
+	                <Label text="List of Workshops" styleClass="workshops-title"/>
+	                <Label fx:id="totalWorkshopsLabel" text="Total: 0" styleClass="workshops-label"/>
+	                <Button text="View Workshops" onAction="#handleViewWorkshops" styleClass="workshops-button"/>
+	            </VBox>
+	
+	            <!-- Students Card -->
+	            <VBox spacing="10" alignment="CENTER" styleClass="view-students-card">
+	                <Label text="List of Students" styleClass="view-students-title"/>
+	                <Label fx:id="totalStudentsLabel" text="Total: 0" styleClass="view-students-label"/>
+	                <Button text="View Students" onAction="#handleViewStudents" styleClass="view-students-button"/>
+	            </VBox>
+	        </HBox>
+	
+	        <!-- Bottom: Workshop Requests Card -->
+	        <VBox spacing="10" alignment="CENTER" styleClass="requests-card">
+	            <Label text="Workshop Requests" styleClass="requests-title"/>
+	            <Label fx:id="totalRequestsLabel" text="Pending: 0" styleClass="requests-label"/>
+	            <Button text="View Requests" onAction="#handleViewRequests" styleClass="requests-button"/>
+	        </VBox>
+	
+	    </VBox>
+	</center>
+
+</BorderPane>

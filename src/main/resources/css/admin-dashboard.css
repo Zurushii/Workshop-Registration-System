@@ -1,0 +1,142 @@
+/* ===== Global Background ===== */
+.root {
+    -fx-background-color: #1e2a38; /* dark bluish */
+}
+
+/* ===== Top Bar ===== */
+.top-bar {
+    -fx-background-color: #243447;
+    -fx-padding: 12;
+}
+.top-bar-label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+.logout-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+.logout-button:hover {
+    -fx-background-color: #c0392b;
+}
+
+/* ===== Content Area ===== */
+.content-area {
+    -fx-padding: 40;
+}
+
+/* ===== Dashboard Cards ===== */
+.dashboard-card {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 20;
+    -fx-background-radius: 10;
+    -fx-spacing: 15;
+}
+.card-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.card-label {
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 14px;
+}
+
+/* ===== Buttons ===== */
+.primary-button {
+    -fx-background-color: #007acc;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+.primary-button:hover {
+    -fx-background-color: #005fa3;
+}
+
+/* ===== Workshops Card (NEW) ===== */
+.workshops-card {
+    -fx-background-color: #34495e;   /* same as students card */
+    -fx-padding: 20;
+    -fx-background-radius: 10;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 3);
+}
+.workshops-title {
+    -fx-text-fill: #3498db;          /* blue for contrast */
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.workshops-label {
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 14px;
+}
+.workshops-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+.workshops-button:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* ===== View Students Card (NEW) ===== */
+.view-students-card {
+    -fx-background-color: #34495e;   /* slightly lighter bluish gray */
+    -fx-padding: 20;
+    -fx-background-radius: 10;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 3);
+}
+.view-students-title {
+    -fx-text-fill: #1abc9c;          /* teal for contrast */
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.view-students-label {
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 14px;
+}
+.view-students-button {
+    -fx-background-color: #1abc9c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+.view-students-button:hover {
+    -fx-background-color: #16a085;
+}
+/* ===== Workshop Requests Card (NEW) ===== */
+.requests-card {
+    -fx-background-color: #34495e;   /* match other cards */
+    -fx-padding: 20;
+    -fx-background-radius: 10;
+    -fx-spacing: 12;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 3);
+}
+
+.requests-title {
+    -fx-text-fill: #f39c12;          /* orange-yellow for alert vibe */
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.requests-label {
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 14px;
+}
+
+.requests-button {
+    -fx-background-color: #f39c12;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+
+.requests-button:hover {
+    -fx-background-color: #d68910;   /* slightly darker hover color */
+}

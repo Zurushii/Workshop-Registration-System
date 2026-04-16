@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.workshop.controller.LoginController"
+           stylesheets="/css/login.css"
+           styleClass="root-pane">
+
+    <GridPane alignment="CENTER" hgap="15" vgap="15" styleClass="login-container"
+              GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+
+        <padding>
+            <Insets top="30" right="40" bottom="30" left="40"/>
+        </padding>
+
+        <!-- Title -->
+        <Label text="University Workshop Registration"
+               GridPane.rowIndex="0" GridPane.columnIndex="0" GridPane.columnSpan="2"
+               styleClass="title"/>
+
+        <Label text="Login to your account"
+               GridPane.rowIndex="1" GridPane.columnIndex="0" GridPane.columnSpan="2"
+               styleClass="subtitle"/>
+
+        <!-- Email -->
+        <Label text="Email:" GridPane.rowIndex="2" GridPane.columnIndex="0"
+               styleClass="label"/>
+        <TextField fx:id="emailField" promptText="Enter your email"
+                   GridPane.rowIndex="2" GridPane.columnIndex="1"
+                   styleClass="input-field"/>
+
+        <!-- Password -->
+        <Label text="Password:" GridPane.rowIndex="3" GridPane.columnIndex="0"
+               styleClass="label"/>
+        <PasswordField fx:id="passwordField" promptText="Enter your password"
+                       GridPane.rowIndex="3" GridPane.columnIndex="1"
+                       styleClass="input-field"/>
+
+        <!-- Buttons -->
+        <HBox spacing="12" alignment="CENTER_RIGHT"
+              GridPane.rowIndex="4" GridPane.columnIndex="1">
+            <Button text="Register" onAction="#handleRegister" styleClass="link-button"/>
+            <Button text="Login" onAction="#handleLogin" styleClass="primary-button"/>
+        </HBox>
+
+        <!-- Message Label -->
+        <Label fx:id="messageLabel"
+               GridPane.rowIndex="5" GridPane.columnIndex="0" GridPane.columnSpan="2"
+               styleClass="message-label"/>
+    </GridPane>
+</StackPane>

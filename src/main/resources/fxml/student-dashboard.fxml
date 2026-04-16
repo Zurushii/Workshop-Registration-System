@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.workshop.controller.StudentDashboardController"
+            stylesheets="/css/student-dashboard.css">
+
+    <!-- ===== TOP BAR ===== -->
+    <top>
+        <HBox styleClass="top-bar">
+            <Label fx:id="welcomeText" text="🎓 Student Dashboard"
+                   styleClass="top-bar-label"/>
+        </HBox>
+    </top>
+
+    <!-- ===== SIDEBAR ===== -->
+    <left>
+        <VBox spacing="10" styleClass="sidebar">
+            <Label text="Menu" styleClass="sidebar-title"/>
+            <Button text="Home" prefWidth="140"
+                    styleClass="sidebar-button"
+                    onAction="#handleBackToWorkshops"/>
+            <Button text="My Requested" prefWidth="140"
+                    styleClass="sidebar-button"
+                    onAction="#handleMyRequests"/>
+            <Button text="Profile" prefWidth="140"
+                    styleClass="sidebar-button"
+                    onAction="#handleProfile"/>
+            <Button text="Logout" prefWidth="140"
+                    styleClass="logout-button"
+                    onAction="#handleLogout"/>
+        </VBox>
+    </left>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <center>
+        <StackPane fx:id="contentArea" styleClass="content-area">
+
+            <!-- Available Workshops Pane -->
+            <VBox fx:id="availableWorkshopsPane" alignment="TOP_CENTER" spacing="15">
+                <Label text="Available Workshops:" styleClass="section-title"/>
+                
+                <!-- 🔹 Filter ComboBox -->
+			    <HBox alignment="CENTER_LEFT" spacing="10">
+			        <Label text="Filter:"/>
+			        <ComboBox fx:id="filterComboBox"
+			                  prefWidth="200"
+			                  promptText="Show all workshops"/>
+			    </HBox>
+    
+                <TableView fx:id="workshopTable" prefHeight="250" prefWidth="652"
+                           styleClass="table-view">
+                    <columns>
+                        <TableColumn fx:id="colTitle" text="Title" prefWidth="150"/>
+                        <TableColumn fx:id="colDescription" text="Description" prefWidth="180"/>
+                        <TableColumn fx:id="colDate" text="Date" prefWidth="100"/>
+                        <TableColumn fx:id="colTime" text="Time" prefWidth="80"/>
+                        <TableColumn fx:id="colLocation" text="Location" prefWidth="100"/>
+                        <TableColumn fx:id="colCapacity" text="Capacity" prefWidth="70"/>
+                    </columns>
+                </TableView>
+                <Button fx:id="requestButton"
+                        text="Request to Join Selected Workshop"
+                        styleClass="primary-button"
+                        onAction="#handleRequestToJoin"/>
+                <Label fx:id="messageLabel" textFill="#2ecc71"/>
+            </VBox>
+
+            <!-- My Requested Pane -->
+            <VBox fx:id="myRequestsPane" alignment="TOP_CENTER" spacing="15" visible="false">
+                <Label text="My Registered Workshops:" styleClass="section-title"/>
+                <TableView fx:id="myRequestsTable" prefHeight="250" prefWidth="450"
+                           styleClass="table-view">
+                    <columns>
+                        <TableColumn fx:id="reqColTitle" text="Workshops Title" prefWidth="200"/>
+                        <TableColumn fx:id="reqColDate" text="Requested Date" prefWidth="120"/>
+                        <TableColumn fx:id="reqColTime" text="Requested Time" prefWidth="120"/>
+                        <TableColumn fx:id="reqColStatus" text="Current Status" prefWidth="120"/>
+                    </columns>
+                </TableView>
+                <Button text="Cancel Selected Registration"
+                        onAction="#handleCancelRequest"
+                        styleClass="danger-button"/>
+                <Button text="Back to All Workshops"
+                        styleClass="secondary-button"
+                        onAction="#handleBackToWorkshops"/>
+            </VBox>
+
+        </StackPane>
+    </center>
+</BorderPane>

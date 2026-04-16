@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.workshop.controller.RegisterController"
+            stylesheets="/css/register.css"
+            styleClass="root-pane">
+
+    <!-- Header -->
+    <top>
+        <Label text="Create Your Account"
+               BorderPane.alignment="CENTER"
+               styleClass="title"/>
+    </top>
+
+    <!-- Center Form -->
+    <center>
+        <GridPane alignment="CENTER" hgap="15" vgap="12" styleClass="register-container">
+            <padding>
+                <Insets top="30" right="40" bottom="30" left="40"/>
+            </padding>
+
+            <!-- Username -->
+            <Label text="FullName:" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="label"/>
+            <TextField fx:id="usernameField" promptText="Choose a display name"
+                       GridPane.rowIndex="0" GridPane.columnIndex="1" styleClass="input-field"/>
+
+            <!-- Email -->
+            <Label text="Email:" GridPane.rowIndex="1" GridPane.columnIndex="0" styleClass="label"/>
+            <TextField fx:id="emailField" promptText="Enter your email"
+                       GridPane.rowIndex="1" GridPane.columnIndex="1" styleClass="input-field"/>
+
+            <!-- Password -->
+            <Label text="Password:" GridPane.rowIndex="2" GridPane.columnIndex="0" styleClass="label"/>
+            <PasswordField fx:id="passwordField" promptText="Create a password"
+                           GridPane.rowIndex="2" GridPane.columnIndex="1" styleClass="input-field"/>
+
+            <!-- Phone Number -->
+            <Label text="Phone Number:" GridPane.rowIndex="3" GridPane.columnIndex="0" styleClass="label"/>
+            <TextField fx:id="phoneField" promptText="e.g. +60123456789"
+                       GridPane.rowIndex="3" GridPane.columnIndex="1" styleClass="input-field"/>
+
+            <!-- Program -->
+            <Label text="Program:" GridPane.rowIndex="4" GridPane.columnIndex="0" styleClass="label"/>
+            <TextField fx:id="programField" promptText="Your program of study"
+                       GridPane.rowIndex="4" GridPane.columnIndex="1" styleClass="input-field"/>
+
+            <!-- Register Button -->
+            <Button text="Register" onAction="#handleRegister"
+                    GridPane.rowIndex="5" GridPane.columnIndex="1" styleClass="primary-button"/>
+
+            <!-- Back to Login -->
+            <Button text="← Back to Login" onAction="#handleBack"
+                    GridPane.rowIndex="6" GridPane.columnIndex="1" styleClass="link-button"/>
+
+            <!-- Message Label -->
+            <Label fx:id="messageLabel"
+                   GridPane.rowIndex="7" GridPane.columnIndex="1"
+                   styleClass="message-label"/>
+        </GridPane>
+    </center>
+</BorderPane>
